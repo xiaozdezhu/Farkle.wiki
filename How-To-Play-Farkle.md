@@ -18,47 +18,129 @@ Once a player has achieved a winning point total, each other player has one last
 
 The points are scored as per following table.
 
-<table class="wikitable">
-<tr>
-<th>Dice combination</th>
-<th>Score</th>
-</tr>
-<tr>
-<td align="center">Each 1</td>
-<td align="center">100</td>
-</tr>
-<tr>
-<td align="center">Each 5</td>
-<td align="center">50</td>
-</tr>
-<tr>
-<td align="center">Three 1s</td>
-<td align="center">1000</td>
-</tr>
-<tr>
-<td align="center">Three 2s</td>
-<td align="center">200</td>
-</tr>
-<tr>
-<td align="center">Three 3s</td>
-<td align="center">300</td>
-</tr>
-<tr>
-<td align="center">Three 4s</td>
-<td align="center">400</td>
-</tr>
-<tr>
-<td align="center">Three 5s</td>
-<td align="center">500</td>
-</tr>
-<tr>
-<td align="center">Three 6s</td>
-<td align="center">600</td>
-</tr>
-<tr>
-<td align="center">Straight (1-2-3-4-5-6)</td>
-<td align="center">1500</td>
-</tr>
-</table>
+<table class="table table-bordered">
+                                <thead>
+                                    <tr>
+                                        <th>Category</th>
+                                        <th>Score</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Each 1</td>
+                                        <td>100</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Each 5</td>
+                                        <td>50</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Three 1s</td>
+                                        <td>1000</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Four 1s</td>
+                                        <td>2000</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Five 1s</td>
+                                        <td>3000</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Six 1s</td>
+                                        <td>4000</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Three 2s</td>
+                                        <td>200</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Four 2s</td>
+                                        <td>400</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Five 2s</td>
+                                        <td>600</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Six 2s</td>
+                                        <td>800</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Three 3s</td>
+                                        <td>300</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Four 3s</td>
+                                        <td>600</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Five 3s</td>
+                                        <td>900</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Six 3s</td>
+                                        <td>1200</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Three 4s</td>
+                                        <td>400</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Four 4s</td>
+                                        <td>800</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Five 4s</td>
+                                        <td>1200</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Six 4s</td>
+                                        <td>1600</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Three 5s</td>
+                                        <td>500</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Four 5s</td>
+                                        <td>1000</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Five 5s</td>
+                                        <td>1500</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Six 5s</td>
+                                        <td>2000</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Three 6s</td>
+                                        <td>600</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Four 6s</td>
+                                        <td>1200</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Five 6s</td>
+                                        <td>1800</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Six 6s</td>
+                                        <td>2400</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Straight (1-2-3-4-5-6)</td>
+                                        <td>1500</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Three pairs</td>
+                                        <td>750</td>
+                                    </tr>
+
+                                </tbody>
+                            </table>
+
 
 For more information on this game please refer to <a href="http://en.wikipedia.org/wiki/Farkle" target="_blank">wikipedia</a>.

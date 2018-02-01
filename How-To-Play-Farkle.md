@@ -18,10 +18,10 @@ Once a player has achieved a winning point total, each other player has one last
 
 The points are scored as per following table.
 
-<table class="table table-bordered">
+                                <table class="table table-bordered">
                                 <thead>
                                     <tr>
-                                        <th>Category</th>
+                                        <th>Combination of Dice</th>
                                         <th>Score</th>
                                     </tr>
                                 </thead>
